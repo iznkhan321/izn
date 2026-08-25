@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday Muhtarma ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;font-family:'Poppins',Arial,sans-serif;color:#3a1414;
+    background:linear-gradient(-45deg,#ffe0dc,#fff3e0,#ffe4e0,#fff0e6);
+    background-size:400% 400%;
+    animation:gradientShift 14s ease infinite;
+    overflow-x:hidden;
+    min-height:100vh;
+  }
+  @keyframes gradientShift{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+  }
+  .page{min-height:100vh;display:none;align-items:center;justify-content:center;padding:24px;position:relative}
+  .page.active{display:flex;animation:fadeIn .7s ease}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+
+  .card{
+    width:min(900px,100%);text-align:center;background:rgba(255,255,255,.85);
+    border:1px solid rgba(255,255,255,.9);border-radius:32px;padding:52px 32px;
+    box-shadow:0 25px 70px rgba(193,18,31,.18),0 0 0 1px rgba(255,255,255,.4) inset;
+    backdrop-filter:blur(14px);
+    position:relative;
+    overflow:hidden;
+  }
+  .card::before{
+    content:'';position:absolute;top:-60%;left:-20%;width:140%;height:140%;
+    background:radial-gradient(circle,rgba(255,205,200,.55),transparent 60%);
+    pointer-events:none;
+  }
+
+  .small{font-size:14px;letter-spacing:3px;text-transform:uppercase;color:#b23a41;font-weight:600}
+  h1{font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(38px,8vw,84px);margin:14px 0;
+     background:linear-gradient(90deg,#c1121f,#e5383b,#c1121f);background-size:200% auto;
+     -webkit-background-clip:text;background-clip:text;color:transparent;
+     animation:shine 5s linear infinite;line-height:1.1}
+  @keyframes shine{to{background-position:200% center}}
+  h2{font-family:'Playfair Display',serif;font-weight:700;font-style:italic;font-size:clamp(28px,6vw,52px);margin:12px 0;color:#c1121f}
+  p{font-size:clamp(16px,2.4vw,21px);line-height:1.8;max-width:720px;margin:18px auto;color:#5c2a2a}
+
+  .emoji{font-size:88px;display:inline-block;animation:float 2.6s ease-in-out infinite}
+  @keyframes float{50%{transform:translateY(-16px) rotate(5deg)}}
+
+  .surprise-box{
+    width:150px;height:150px;margin:0 auto 6px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;position:relative;
+    background:radial-gradient(circle at 35% 30%,#ff6b6b,#c1121f 65%,#8a0f18);
+    box-shadow:0 16px 40px rgba(193,18,31,.4),0 0 0 8px rgba(193,18,31,.08),0 0 0 16px rgba(193,18,31,.05);
+    animation:pulseGlow 2.4s ease-in-out infinite;
+  }
+  .surprise-box::before{
+    content:'';position:absolute;inset:-10px;border-radius:50%;
+    border:2px dashed rgba(193,18,31,.35);animation:spin 12s linear infinite;
+  }
+  @keyframes pulseGlow{
+    0%,100%{box-shadow:0 16px 40px rgba(193,18,31,.4),0 0 0 8px rgba(193,18,31,.08),0 0 0 16px rgba(193,18,31,.05)}
+    50%{box-shadow:0 20px 50px rgba(193,18,31,.55),0 0 0 12px rgba(193,18,31,.12),0 0 0 22px rgba(193,18,31,.06)}
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .surprise-box .emoji{font-size:64px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25));animation:float 2.6s ease-in-out infinite}
+
+  .final-badge{
+    width:130px;height:130px;margin:0 auto 8px;border-radius:50%;position:relative;
+    display:flex;align-items:center;justify-content:center;
+    background:conic-gradient(from 0deg,#c1121f,#ffb703,#e5383b,#c1121f);
+    animation:spin 8s linear infinite;
+  }
+  .final-badge::after{
+    content:'';position:absolute;inset:6px;border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,#fff8f4,#ffe2df);
+  }
+  .final-badge .emoji{position:relative;z-index:2;font-size:56px;animation:float 2.6s ease-in-out infinite}
+  .divider{
+    width:70px;height:3px;margin:22px auto;border-radius:3px;
+    background:linear-gradient(90deg,transparent,#c1121f,transparent);
+  }
+
+  .btn{
+    border:0;border-radius:999px;padding:17px 36px;font-size:17px;font-weight:700;
+    cursor:pointer;margin:10px;transition:.25s cubic-bezier(.4,0,.2,1);
+    box-shadow:0 10px 25px rgba(193,18,31,.22);font-family:'Poppins',sans-serif;
+  }
+  .primary{background:linear-gradient(135deg,#e5383b,#c1121f);color:white;letter-spacing:.3px}
+  .primary:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 16px 32px rgba(193,18,31,.32)}
+  .primary:active{transform:translateY(-1px) scale(.98)}
+  .secondary{background:#fff;color:#7a2a30;border:1px solid #f4c9c9}
+
+  .choice{position:relative;min-height:180px;margin-top:26px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+  #noBtn{position:relative}
+
+  .progress{display:flex;gap:8px;justify-content:center;margin-bottom:22px}
+  .dot{width:8px;height:8px;border-radius:50%;background:#f3c9c9;transition:.3s}
+  .dot.on{background:#c1121f;width:24px;border-radius:5px}
+
+  .letter{
+    text-align:left;max-width:760px;margin:25px auto;background:#fffaf3;
+    border-radius:20px;padding:30px 32px;border-left:6px solid #c1121f;
+    box-shadow:0 12px 32px rgba(0,0,0,.06);position:relative
+  }
+  .letter::before{content:'❝';position:absolute;top:-6px;left:16px;font-size:60px;color:#f3c9c9;font-family:Georgia,serif}
+  .letter p{margin:14px auto;font-size:clamp(15px,2.2vw,19px)}
+
+  .gallery{
+    display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;
+    gap:22px 18px;margin-top:36px;padding:10px 4px
+  }
+  .photo{
+    width:150px;aspect-ratio:4/5;border-radius:6px;border:none;
+    background:#fffdf9;display:flex;align-items:center;
+    justify-content:center;padding:12px 12px 26px;color:#8a2e35;font-weight:600;
+    transition:.35s cubic-bezier(.34,1.4,.64,1);position:relative;overflow:visible;
+    box-shadow:0 8px 18px rgba(58,20,20,.16),0 2px 4px rgba(58,20,20,.08);
+  }
+  .photo:nth-child(6n+1){transform:rotate(-6deg) translateY(4px)}
+  .photo:nth-child(6n+2){transform:rotate(4deg) translateY(-6px)}
+  .photo:nth-child(6n+3){transform:rotate(-3deg) translateY(10px)}
+  .photo:nth-child(6n+4){transform:rotate(7deg) translateY(0)}
+  .photo:nth-child(6n+5){transform:rotate(-8deg) translateY(6px)}
+  .photo:nth-child(6n+6){transform:rotate(3deg) translateY(-2px)}
+  .photo::before{
+    content:'📌';position:absolute;top:-16px;left:50%;transform:translateX(-50%) rotate(-8deg);
+    font-size:22px;filter:drop-shadow(0 3px 3px rgba(0,0,0,.25));z-index:2;pointer-events:none
+  }
+  .photo-inner{
+    width:100%;height:100%;border-radius:2px;border:2px dashed #d98b8b;
+    background:linear-gradient(135deg,#fff,#ffe2df);display:flex;align-items:center;justify-content:center
+  }
+  .photo:hover{transform:rotate(0deg) translateY(-10px) scale(1.08) !important;
+    box-shadow:0 20px 34px rgba(193,18,31,.28),0 4px 10px rgba(58,20,20,.12);z-index:5}
+  .photo-label{font-size:12px;text-align:center;line-height:1.5;font-weight:600;letter-spacing:.3px;color:#7a2a30;display:flex;flex-direction:column;align-items:center;gap:6px}
+  .cam-icon{
+    width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,#ffe2df,#ffc9c4);font-size:18px;
+    box-shadow:0 4px 10px rgba(193,18,31,.18),inset 0 0 0 1px rgba(193,18,31,.15);
+  }
+  .photo.filled .photo-inner{border-style:solid;border-color:#f4dede}
+  .photo.filled img{width:100%;height:100%;object-fit:cover;border-radius:2px}
+  .photo.filled .photo-label{display:none}
+  @media(max-width:520px){.photo{width:118px}}
+
+  .hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+  .heart{position:absolute;bottom:-30px;font-size:24px;animation:rise linear forwards}
+  @keyframes rise{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+
+  .balloon{position:absolute;bottom:-120px;font-size:46px;animation:floatUp linear forwards;pointer-events:none}
+  @keyframes floatUp{to{transform:translateY(-130vh) translateX(var(--drift,20px));opacity:0}}
+
+  .date{display:inline-block;background:linear-gradient(135deg,#ffd9d5,#ffc9c4);color:#a3181f;padding:10px 20px;border-radius:999px;font-weight:700;letter-spacing:.5px;box-shadow:0 4px 14px rgba(193,18,31,.12)}
+  .signature{font-family:'Playfair Display',serif;font-style:italic;font-size:22px;font-weight:700;color:#c1121f;margin-top:24px}
+  .hint{margin-top:14px}
+  .no-msg{
+    min-height:26px;font-weight:700;color:#c1121f;font-size:16px;
+    opacity:0;transform:translateY(-6px);transition:.3s;margin:14px 0 0;
+  }
+  .no-msg.show{opacity:1;transform:translateY(0)}
+
+  canvas{position:fixed;inset:0;pointer-events:none;z-index:10}
+  .sparkle{position:absolute;font-size:20px;opacity:0;animation:sparkle 1.8s ease-in-out infinite}
+  @keyframes sparkle{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:1;transform:scale(1.1)}}
+
+  .emoji svg,.sparkle svg,.cam-icon svg{display:block;width:1em;height:1em}
+  .sparkle{filter:drop-shadow(0 2px 3px rgba(58,20,20,.18))}
+  @media(max-width:520px){.card{padding:40px 20px;border-radius:24px}.btn{padding:15px 26px;font-size:16px}}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<div class="hearts" id="hearts"></div>
+
+<section class="page active" id="p1">
+  <div class="card">
+    <span class="sparkle" style="top:10%;left:8%"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2c.6 3.6 1.8 4.8 5.4 5.4-3.6.6-4.8 1.8-5.4 5.4-.6-3.6-1.8-4.8-5.4-5.4C10.2 6.8 11.4 5.6 12 2z" fill="#ffb703" stroke="#e5383b" stroke-width=".6" stroke-linejoin="round"/>
+    </svg></span>
+    <span class="sparkle" style="top:16%;right:10%;animation-delay:.6s"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2c.6 3.6 1.8 4.8 5.4 5.4-3.6.6-4.8 1.8-5.4 5.4-.6-3.6-1.8-4.8-5.4-5.4C10.2 6.8 11.4 5.6 12 2z" fill="#ffd166" stroke="#e5383b" stroke-width=".6" stroke-linejoin="round"/>
+    </svg></span>
+    <div class="surprise-box"><div class="emoji"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4.5" y="10.5" width="15" height="9.5" rx="1.2" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/>
+      <rect x="3.3" y="7.3" width="17.4" height="4" rx="1" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/>
+      <line x1="12" y1="7.3" x2="12" y2="20" stroke="#fff" stroke-width="1.2"/>
+      <path d="M12 7.3c-1.6-3-6-2.6-5.4.3.4 2 3 1.8 5.4-.3z" stroke="#fff" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M12 7.3c1.6-3 6-2.6 5.4.3-.4 2-3 1.8-5.4-.3z" stroke="#fff" stroke-width="1.1" stroke-linejoin="round"/>
+    </svg></div></div>
+    <div class="small">A special surprise</div>
+    <h1>Happy Birthday,<br>Muhtarma ❤️</h1>
+    <div class="date">2 November 🎂</div>
+    <p>Muhtarma, aap ke liye kuch khaas banaya gaya hai... ✨</p>
+    <button class="btn primary" onclick="nextPage(2)">Open Surprise 💌</button>
+  </div>
+</section>
+
+<section class="page" id="p2">
+  <div class="card">
+    <div class="progress"><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+    <div class="emoji"><svg viewBox="0 0 100 100" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="46" fill="#fffaf3" stroke="#f3c9c9" stroke-width="3"/>
+      <circle cx="40" cy="52" r="21" fill="none" stroke="#7a2a30" stroke-width="1.6"/>
+      <path d="M31 46c1.5-2 4-2 5.5 0M43 46c1.5-2 4-2 5.5 0" stroke="#7a2a30" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+      <ellipse cx="40" cy="59" rx="3" ry="3.6" fill="none" stroke="#c1121f" stroke-width="1.6"/>
+      <circle cx="28" cy="57" r="3.3" fill="#ffb3ad" opacity=".7"/>
+      <circle cx="53" cy="57" r="3.3" fill="#ffb3ad" opacity=".7"/>
+      <path d="M65 30c-8-6-17 2-17 9 0 8 10 14 17 20 7-6 17-12 17-20 0-7-9-15-17-9z" fill="#c1121f"/>
+      <path d="M17 30c1-1.5 3-1.5 3.6.3M76 24c1.2-1 2.8-.7 3.2.8" stroke="#e5383b" stroke-width="1.3" stroke-linecap="round"/>
+    </svg></div>
+    <h2>Ek chhota sa sawaal...</h2>
+    <p>Kya aap apna birthday surprise dekhne ke liye ready hain? 🎉</p>
+    <div class="choice">
+      <button class="btn primary" onclick="nextPage(3)">YES! 😍</button>
+      <button class="btn secondary" id="noBtn">NO 🙈</button>
+    </div>
+    <p id="noMsg" class="no-msg"></p>
+    <p class="small hint"><b>Hint: NO button itni asaani se nahi maanega 😄</b></p>
+  </div>
+</section>
+
+<section class="page" id="p3">
+  <div class="card">
+    <div class="progress"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div>
+    <div class="emoji"><svg viewBox="0 0 100 100" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="46" fill="#fffaf3" stroke="#f3c9c9" stroke-width="3"/>
+      <rect x="22" y="34" width="56" height="38" rx="3" fill="none" stroke="#7a2a30" stroke-width="1.8"/>
+      <path d="M22 36l28 24 28-24" fill="none" stroke="#7a2a30" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M50 46c-3-4-9-3-9 1.3 0 3.6 4.4 6 9 9.7 4.6-3.7 9-6.1 9-9.7 0-4.3-6-5.3-9-1.3z" fill="#c1121f"/>
+      <path d="M67 28c1-1.4 2.6-1 3 .6M25 66c1-1.3 2.6-1 3 .6" stroke="#e5383b" stroke-width="1.2" stroke-linecap="round"/>
+    </svg></div>
+    <h2>Meri Pyari Muhtarma ❤️</h2>
+    <div class="letter">
+      <p>
+        Aaj ka din bohat khaas hai kyun ke aaj aap ka birthday hai. 🎂✨
+        Allah aap ko hamesha khush rakhe, sehat de aur aap ki har achi dua qabool kare.
+      </p>
+      <p>
+        Aap ki muskurahat aur aap ki khushi bohat qeemti hai. Umeed hai aap ki zindagi
+        hamesha khoobsurat lamhon, sukoon aur khushiyon se bhari rahe. ❤️
+      </p>
+      <p>
+        Is chhote se surprise ka maqsad bas itna hai ke aap ko aap ke khaas din par
+        ek pyari si muskurahat mile. 🥹🎉
+      </p>
+      <div class="signature">— IZN ❤️</div>
+    </div>
+    <button class="btn primary" onclick="nextPage(4)">Ek aur surprise 🎁</button>
+  </div>
+</section>
+
+<section class="page" id="p4">
+  <div class="card">
+    <div class="progress"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div></div>
+    <div class="emoji"><svg viewBox="0 0 100 100" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="46" fill="#fffaf3" stroke="#f3c9c9" stroke-width="3"/>
+      <rect x="20" y="40" width="60" height="34" rx="6" fill="none" stroke="#7a2a30" stroke-width="1.8"/>
+      <rect x="38" y="29" width="20" height="11" rx="2.5" fill="none" stroke="#7a2a30" stroke-width="1.8"/>
+      <circle cx="50" cy="57" r="13" fill="none" stroke="#c1121f" stroke-width="1.8"/>
+      <circle cx="50" cy="57" r="6.5" fill="none" stroke="#c1121f" stroke-width="1.4"/>
+      <circle cx="70" cy="46" r="2.4" fill="#e5383b"/>
+      <path d="M64 34c1.5-2 3.6-2 4.4.4M32 68c1.4-1.7 3.4-1.4 3.8.6" stroke="#e5383b" stroke-width="1.1" stroke-linecap="round"/>
+    </svg></div>
+    <h2>Our Beautiful Memories</h2>
+    <div class="gallery" id="gallery">
+      <div class="photo filled"><div class="photo-inner"><img src="images/photo1.jpg" alt="Memory 1"></div></div>
+      <div class="photo filled"><div class="photo-inner"><img src="images/photo2.jpg" alt="Memory 2"></div></div>
+      <div class="photo filled"><div class="photo-inner"><img src="images/photo3.jpg" alt="Memory 3"></div></div>
+      <div class="photo filled"><div class="photo-inner"><img src="images/photo4.jpg" alt="Memory 4"></div></div>
+      <div class="photo filled"><div class="photo-inner"><img src="images/photo5.jpg" alt="Memory 5"></div></div>
+      <div class="photo filled"><div class="photo-inner"><img src="images/photo6.jpg" alt="Memory 6"></div></div>
+    </div>
+    <button class="btn primary" onclick="nextPage(5)">Ready for Celebration 🎉</button>
+  </div>
+</section>
+
+<section class="page" id="p5">
+  <div class="card">
+    <div class="progress"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div></div>
+    <div class="final-badge"><div class="emoji"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 3c-1 1-1.4 2-.6 3 .8 1-.2 2-1 1" stroke="#e5383b" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M12 6.2c1 0 1.4.9 1.4 1.7v1.6h-2.8V7.9c0-.8.4-1.7 1.4-1.7z" fill="#ffb703"/>
+      <rect x="4.3" y="10.5" width="15.4" height="4.6" rx="1" stroke="#7a2a30" stroke-width="1.3"/>
+      <rect x="3" y="15.1" width="18" height="6" rx="1.4" stroke="#7a2a30" stroke-width="1.3"/>
+      <path d="M6 18c1 .8 2 .8 3 0s2-.8 3 0 2 .8 3 0 2-.8 3 0" stroke="#c1121f" stroke-width="1.1" stroke-linecap="round" fill="none"/>
+      <path d="M8 12.8c.8.6 1.6.6 2.4 0M13.6 12.8c.8.6 1.6.6 2.4 0" stroke="#c1121f" stroke-width="1" stroke-linecap="round" opacity=".7"/>
+    </svg></div></div>
+    <div class="small">The celebration begins</div>
+    <h1>Happy Birthday<br>Muhtarma! ❤️</h1>
+    <p>
+      Dua hai ke aap ka yeh naya saal aap ki zindagi mein bohat sari khushiyan,
+      kamyabi aur khoobsurat yaadein le kar aaye. ✨
+    </p>
+    <p><b>Hamesha muskurati rehna. ❤️</b></p>
+    <div class="divider"></div>
+    <div class="signature">With best wishes — IZN 🎉</div>
+    <button class="btn primary" onclick="celebrate()">Celebrate! 🎊</button>
+  </div>
+</section>
+
+<script>
+function nextPage(n){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('p'+n).classList.add('active');
+  window.scrollTo(0,0);
+  if(n===5) celebrate();
+}
+const no=document.getElementById('noBtn');
+const noMsg=document.getElementById('noMsg');
+const noTeases=['Really? 😏','Pakka open nahi karna? 🙈','Are you sure? 👀','Itni jaldi mat karo! 😄','Sochlo dobara... 💭','Nahi chalega ye! 😂'];
+let noClicks=0;
+function moveNo(){
+  const x=(Math.random()*240)-120;
+  const y=(Math.random()*110)-55;
+  no.style.transform=`translate(${x}px,${y}px)`;
+  noMsg.textContent=noTeases[noClicks%noTeases.length];
+  noMsg.classList.add('show');
+  noClicks++;
+}
+no.addEventListener('mouseenter',moveNo);
+no.addEventListener('click',moveNo);
+no.addEventListener('touchstart',e=>{e.preventDefault();moveNo()},{passive:false});
+
+const heartStickers=[
+  '<svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 20c-5-4-9-7.5-9-12A5 5 0 0 1 12 5a5 5 0 0 1 9 3c0 4.5-4 8-9 12z" fill="#ff5f7e"/></svg>',
+  '<svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 20c-5-4-9-7.5-9-12A5 5 0 0 1 12 5a5 5 0 0 1 9 3c0 4.5-4 8-9 12z" fill="#c1121f"/></svg>',
+  '<svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2c.6 3.6 1.8 4.8 5.4 5.4-3.6.6-4.8 1.8-5.4 5.4-.6-3.6-1.8-4.8-5.4-5.4C10.2 6.8 11.4 5.6 12 2z" fill="#ffb703"/></svg>',
+  '<svg viewBox="0 0 24 24" width="22" height="22"><g fill="#cdb4db"><circle cx="12" cy="6" r="3.2"/><circle cx="17.5" cy="12" r="3.2"/><circle cx="12" cy="18" r="3.2"/><circle cx="6.5" cy="12" r="3.2"/></g><circle cx="12" cy="12" r="2.8" fill="#ffb703"/></svg>'
+];
+function makeHeart(){
+  const h=document.createElement('div');h.className='heart';
+  h.innerHTML=heartStickers[Math.floor(Math.random()*heartStickers.length)];
+  h.style.left=Math.random()*100+'vw';
+  h.style.animationDuration=(4+Math.random()*4)+'s';
+  document.getElementById('hearts').appendChild(h);
+  setTimeout(()=>h.remove(),8000);
+}
+setInterval(makeHeart,650);
+
+const balloonStickers=[
+  '<svg viewBox="0 0 24 32" width="26" height="34"><ellipse cx="12" cy="9" rx="7" ry="8.5" fill="#ff6b6b"/><path d="M12 17.5l-1.4 2 1.4 1.4-1.4 1.4 1.4 1.4" stroke="#7a2a30" stroke-width="1" fill="none"/></svg>',
+  '<svg viewBox="0 0 24 32" width="26" height="34"><ellipse cx="12" cy="9" rx="7" ry="8.5" fill="#ffb703"/><path d="M12 17.5l-1.4 2 1.4 1.4-1.4 1.4 1.4 1.4" stroke="#7a2a30" stroke-width="1" fill="none"/></svg>',
+  '<svg viewBox="0 0 24 32" width="26" height="34"><ellipse cx="12" cy="9" rx="7" ry="8.5" fill="#7bdff2"/><path d="M12 17.5l-1.4 2 1.4 1.4-1.4 1.4 1.4 1.4" stroke="#7a2a30" stroke-width="1" fill="none"/></svg>',
+  '<svg viewBox="0 0 24 24" width="24" height="24"><g stroke="#e5383b" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/><line x1="5" y1="5" x2="7.8" y2="7.8"/><line x1="16.2" y1="16.2" x2="19" y2="19"/><line x1="19" y1="5" x2="16.2" y2="7.8"/><line x1="7.8" y1="16.2" x2="5" y2="19"/></g><circle cx="12" cy="12" r="2.6" fill="#ffb703"/></svg>'
+];
+function makeBalloon(){
+  const b=document.createElement('div');b.className='balloon';
+  b.innerHTML=balloonStickers[Math.floor(Math.random()*balloonStickers.length)];
+  b.style.left=Math.random()*100+'vw';
+  b.style.setProperty('--drift',(Math.random()*80-40)+'px');
+  b.style.animationDuration=(6+Math.random()*4)+'s';
+  document.getElementById('hearts').appendChild(b);
+  setTimeout(()=>b.remove(),11000);
+}
+setInterval(makeBalloon,2200);
+
+const canvas=document.getElementById('confetti'),ctx=canvas.getContext('2d');
+function celebrate(){
+  canvas.width=innerWidth;canvas.height=innerHeight;
+  const shapes=['rect','circle'];
+  const bits=Array.from({length:450},()=>({
+    x:Math.random()*canvas.width,y:-20-Math.random()*canvas.height*1.5,
+    vx:-2.5+Math.random()*5,vy:1.5+Math.random()*4.5,s:4+Math.random()*8,
+    rot:Math.random()*360,vr:-6+Math.random()*12,
+    shape:shapes[Math.floor(Math.random()*shapes.length)],
+    c:['#ff5f7e','#ffd166','#7bdff2','#b8f2e6','#cdb4db','#ffb703'][Math.floor(Math.random()*6)]
+  }));
+  let frames=0;
+  function draw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    bits.forEach(b=>{
+      ctx.save();
+      ctx.translate(b.x,b.y);
+      ctx.rotate(b.rot*Math.PI/180);
+      ctx.fillStyle=b.c;
+      if(b.shape==='circle'){
+        ctx.beginPath();ctx.arc(0,0,b.s/2,0,Math.PI*2);ctx.fill();
+      } else {
+        ctx.fillRect(-b.s/2,-b.s/2,b.s,b.s*.6);
+      }
+      ctx.restore();
+      b.x+=b.vx;b.y+=b.vy;b.rot+=b.vr;
+      if(b.y>canvas.height+30){ b.y=-20; b.x=Math.random()*canvas.width; }
+    });
+    frames++;
+    if(frames<480) requestAnimationFrame(draw); else ctx.clearRect(0,0,canvas.width,canvas.height);
+  }
+  draw();
+}
+addEventListener('resize',()=>{canvas.width=innerWidth;canvas.height=innerHeight});
+</script>
+</body>
+</html>
